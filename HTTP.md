@@ -5,9 +5,14 @@
 ## PATCH - Partially Update
 ## DELETE
 
-## Request Content
+# Request Content
 * Version Type
 * URL
 * Method
 * Request Headers
 * Body (optional)
+
+## Request Headers
+* Cookies
+* User-agents
+* Referrers
