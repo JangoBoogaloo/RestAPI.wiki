@@ -5,7 +5,7 @@
 ## PATCH - Partially Update
 ## DELETE
 
-# Request Content
+# Request
 * Version Type
 * URL
 * Method
@@ -16,3 +16,15 @@
 * Cookies
 * User-agents
 * Referrers
+
+# Response
+* Requested Resource
+* Content Length
+* Content Type
+* Headers
+
+<br/>
+
+* Etags
+* Time Last Modified
+* HTTP Status Code
