@@ -1,7 +1,7 @@
 # Method
 ## GET - Retrieve
 ## POST - Create
-## PUT - Create or Update - Idempotence
+## PUT - Create or Update - `Idempotence`
 ## PATCH - Partially Update
 ## DELETE
 
