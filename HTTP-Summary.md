@@ -1,9 +1,49 @@
 # Method
 ## GET - Retrieve
+* `/api/items/1`
+* `/api/items`
+* `/api/items?catagory=A`
+* `/api/items?perpage=3&page=2`
+
 ## POST - Create
+* `/api/items`
+
+```Json
+{
+
+  "title":"Beef Steak",
+
+  "price": 5.50,
+
+  "category":"main",
+
+}
+```
+
 ## PUT - Create or Update - `Idempotence`
+* `/api/items/1`
+```Json
+{
+
+  "title":"Beef Steak",
+
+  "price": 5.50,
+
+  "category":"main",
+
+}
+```
+
 ## PATCH - Partially Update
+* `/api/items/1`
+```Json
+{
+  "price": 5.50
+}
+```
+
 ## DELETE
+* `/api/items/1`
 
 # Request
 * Version Type
