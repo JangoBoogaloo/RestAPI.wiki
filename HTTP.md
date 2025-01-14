@@ -28,3 +28,6 @@
 * Etags
 * Time Last Modified
 * HTTP Status Code
+
+## Status Code
+![image](https://github.com/user-attachments/assets/c0e9dec5-472b-4c3e-84cc-dd47187501b0)
