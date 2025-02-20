@@ -12,4 +12,4 @@
 
 ## Always use Nouns
 * ❌ never use verb: `/get-users`
-* ❌ Never use resource file extension as API: `order/{orderId}.json`
+* ❌ Never use resource file extension as API: `order/{orderId}.json` ✅ `order/{orderId}?format=json`
