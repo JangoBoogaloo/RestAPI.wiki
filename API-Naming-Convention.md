@@ -7,4 +7,9 @@
 ## `/`: hierarchical relationship
 <img width="801" alt="Screenshot 2025-02-20 at 5 11 46 PM" src="https://github.com/user-attachments/assets/30092b6b-6e3d-4ceb-8227-68f600cfb415" />
 
+* items ordered by a customer: `/customers/{customerId}/orders/{orderId}/order-items/`
+
+
+## Always use Nouns
+⚠️ never use `/get-users`
 
