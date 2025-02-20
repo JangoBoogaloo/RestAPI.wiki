@@ -2,3 +2,4 @@
 
 ## camelCase: variable
 `/orders/{orderId}/menu-items`
+`/customers/{customerId}/orders`
