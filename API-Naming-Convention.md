@@ -10,6 +10,6 @@
 * items ordered by a customer: `/customers/{customerId}/orders/{orderId}/order-items/`
 
 
-## Always use Nouns
-* ❌ never use verb: `/get-users`
+## Bad Practice
+* ❌ never use verb: `/get-users` ✅ Always user nouns `/users/{userId}
 * ❌ Never use resource file extension as API: `order/{orderId}.json` ✅ `order/{orderId}?format=json`
