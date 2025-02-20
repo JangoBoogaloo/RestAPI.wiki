@@ -11,5 +11,5 @@
 
 
 ## Always use Nouns
-⚠️ never use `/get-users`
+⚠️ never use verb: `/get-users`
 
