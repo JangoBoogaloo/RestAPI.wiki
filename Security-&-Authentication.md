@@ -18,3 +18,4 @@
 3. API call include `user-token`
 4. Server check `user-token`
 
+e.g. JWT - JSON Web Token
