@@ -3,7 +3,8 @@
 * Use HTTPS
 
 ## Signed URLs
-HMAC
+* gives third parties limited access to a specific resource for a brief period of time
+* e.g. HMAC
 
 ## Status Code
 * `401` Unauthorized
