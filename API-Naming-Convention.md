@@ -15,7 +15,7 @@
 * ❌ Never use resource file extension as API: `order/{orderId}.json` ✅ `order/{orderId}?format=json`
 
 * ❌ Trailing slash: `/orders/{orderId}/` ✅ `/orders/{orderId}`
-* ❌ Avoid File Extension: `/users/{userId}.json`
+* ❌ Avoid File Extension: `/users/{userId}.json` ✅ `/users/{userId}?format=json`
 
 ## Query String Parameter `?` For Data Type
 
