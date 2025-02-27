@@ -19,3 +19,5 @@
 ## Query String Parameter `?` For Data Type
 
 `/menu-items/?catagory=main`
+
+## Use `,` for data separation
