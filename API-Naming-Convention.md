@@ -16,6 +16,6 @@
 
 * ❌ Trailing slash: `/orders/{orderId}/` ✅ `/orders/{orderId}`
 
-## Query String Parameter `?`
+## Query String Parameter `?` For data type
 
 `/menu-items/?catagory=main`
