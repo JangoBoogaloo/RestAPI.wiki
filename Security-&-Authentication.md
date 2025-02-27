@@ -8,7 +8,7 @@
 
 ## Status Code
 * `401` Unauthorized
-* `403` Forbidden
+* `403` Forbidden (no authority to perform the action, lack of permission)
 
 ## `Token-based Auth`
 1. `username + password` => SignIn API
