@@ -14,6 +14,8 @@
 * ❌ never use verb: `/get-users` ✅ Always user nouns `/users/{userId}`
 * ❌ Never use resource file extension as API: `order/{orderId}.json` ✅ `order/{orderId}?format=json`
 
+* ❌ Trailing slash: `/orders/{orderId}/` ✅ `/orders/{orderId}`
+
 ## Query String Parameter `?`
 
 `/menu-items/?catagory=main`
