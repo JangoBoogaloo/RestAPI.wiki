@@ -17,3 +17,6 @@
 4. Server check `user-token`
 
 e.g. JWT - JSON Web Token
+
+## Firewall
+Only allow specific IP address access
