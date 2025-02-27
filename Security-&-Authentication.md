@@ -7,7 +7,7 @@
 * e.g. HMAC
 
 ## Status Code
-* `401` Unauthorized
+* `401` Unauthorized (un-authenticate)
 * `403` Forbidden (no authority to perform the action, lack of permission)
 
 ## `Token-based Auth`
